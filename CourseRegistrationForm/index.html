@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Course Registration Form</title>
+  </head>
+  <body>
+    <h1>Course Registration Form</h1>
+   
+    <form action="">
+      <fieldset>
+        <legend>
+          Personal Details
+        </legend>
+      
+      <table>
+        <tr>
+          <td><label for="fname"> First Name</label></td>
+          <td><input
+        name="fname"
+        id="fname"
+        type="text"
+        placeholder="ex:- Priti Priyanka"</td>
+        </tr>
+      
+
+        <tr>
+          <td><label for="SurName"> Sur Name</label></td>
+          <td><input name="Surname" id="Surname" type="text" placeholder="ex:dash"></td>
+        </tr>
+
+        <tr>
+          <td><label for="Mobilenumber"> Mob.No</label></td>
+          <td><input
+        name="Mobilenumber"
+        id="MobileNumber"
+        type="text"
+        placeholder="ex:- 0123456789"></td>
+          
+        </tr>
+
+        <tr>
+          <td><label for="email"> E-mail</label></td>
+          <td><input
+        name="email"
+        id="email"
+        type="text"
+        placeholder="ex:- abc000@gmail.com"></td>
+        </tr>
+
+        <tr>
+          <td><label for="Passwrd"> Password</label></td>
+          <td><input
+        name=" Passwrd"
+        id=" Passwrd"
+        type="text"
+        placeholder="min 8 characters"
+      /></td>
+        </tr>
+
+        <tr>
+          <td><label for="Confrm Passwd"> Confirm Password</label></td>
+          <td><input
+        name="Confrm Passwd"
+        id="Confrm Passwd"
+        type="text"
+        placeholder="min 8 characters"
+      /></td>
+        </tr>
+
+        <tr>
+          <td> <label for="dob"> DOB</label></td>
+          <td><input name="dob" id="dob" type="date" /></td>
+        </tr>
+
+        <tr>
+          <td> <label for="age"> Age</label></td>
+          <td>  <input name="age" id="age" type="number" min="18" max="65" /></td>
+        </tr>
+</table>
+
+      <label for="gender">Gender:</label>
+      <input type="radio" name="gender" id="gender" value="Male" /><label
+        >Male</label
+      >
+      <input type="radio" name="gender" id="gender" value="Female" /><label
+        >Female</label
+      >
+      <input type="radio" name="gender" id="gender" value=" Others" /><label
+        >Others</label
+      >
+      <br />
+      <br />
+      <label for="selection">Select Country</label><br />
+      <select name="country" id="country">
+        <option value="INDIA">India</option>
+        <option value="USA">USA</option>
+        <option value="AUSTRALIA">Australia</option>
+        <option value="GERMANY">Germany</option>
+      </select>
+      <br />
+      <br>
+      <label for="upload">Upload Picture</label>
+      <input type="file" name="upload" id="upload" />
+      <br />
+      
+      <input type="reset" />
+      <br />
+      <br />
+      <fieldset>
+        <legend>
+          Course Details
+        </legend>
+      <label for="selection">Select Course</label><br />
+      <select name="" id="">
+        <option value="">Java FullStack</option>
+        <option value="">Python FullStack</option>
+        <option value="">Mern FullStack</option>
+      </select>
+      <br />
+      <br />
+      <label for="delhivery mode">delhivery mode</label>
+      <input
+        type="radio"
+        name="delhivery mode"
+        id="delhivery mode"
+        value=" Offline"
+      />
+      <label>Offline</label>
+      <input
+        type="radio"
+        name="delhivery mode"
+        id="delhivery mode"
+        value=" Online"
+      />
+      <label>Online</label>
+      <br />
+      <br />
+
+      <input type="submit" />
+    </form>
+  </body>
+</html>
